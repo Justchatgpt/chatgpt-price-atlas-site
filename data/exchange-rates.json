@@ -2,390 +2,394 @@
   "base": "USD",
   "rates": {
     "USD": 1,
-    "CLP": 1015.43,
-    "BRL": 5.7725,
-    "CNY": 6.6995,
-    "AED": 3.6728,
-    "AUD": 1.5671,
-    "COP": 3461.01,
-    "CAD": 1.449,
-    "CHF": 0.8741,
+    "AUD": 1.5643,
+    "CHF": 0.8725,
+    "BRL": 5.7623,
+    "CNY": 6.7014,
+    "CLP": 1015.33,
+    "COP": 3471.82,
+    "AED": 3.6725,
+    "CAD": 1.448,
+    "CZK": 22.939,
+    "DKK": 7.0034,
+    "EUR": 0.9367,
     "EGP": 54.15,
-    "CZK": 22.9682,
-    "DKK": 7.0087,
+    "HUF": 343.528,
     "IDR": 18345.0,
-    "GBP": 0.7851,
-    "EUR": 0.9372,
+    "GBP": 0.7836,
     "INR": 92.08,
-    "ILS": 3.3862,
-    "HUF": 344.02,
-    "MYR": 4.1775,
-    "MXN": 20.0028,
-    "KRW": 1357.52,
-    "NGN": 1374.38,
-    "KZT": 466.69,
-    "JPY": 162.258,
-    "NZD": 1.8803,
-    "PEN": 3.4747,
-    "QAR": 3.64,
+    "ILS": 3.3789,
+    "KZT": 467.74,
+    "MXN": 19.979,
+    "NGN": 1377.13,
+    "NOK": 10.1445,
+    "MYR": 4.185,
+    "PEN": 3.4686,
+    "NZD": 1.8806,
+    "PLN": 4.1849,
     "PKR": 275.9,
-    "NOK": 10.1612,
-    "PHP": 64.138,
-    "RON": 4.974,
-    "SAR": 3.7522,
-    "PLN": 4.1884,
-    "SEK": 10.6713,
+    "PHP": 64.04,
+    "QAR": 3.64,
+    "RON": 5.0,
+    "SEK": 10.6491,
+    "SGD": 1.3038,
+    "THB": 33.96,
+    "TWD": 33.066,
+    "TRY": 51.2225,
     "VND": 26062.0,
-    "TRY": 51.2688,
-    "TWD": 33.111,
-    "THB": 34.02,
+    "ZAR": 17.7043,
     "TZS": 2689.0,
-    "ZAR": 17.7682,
-    "SGD": 1.3016
+    "KRW": 1357.52,
+    "JPY": 162.258,
+    "SAR": 3.7522
   },
   "quotes": {
-    "CLP": {
-      "rate": 1015.43,
-      "quotedAt": "2026-12-16T17:59:13+00:00",
+    "AUD": {
+      "rate": 1.5643,
+      "quotedAt": "2026-12-17T00:07:43+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/CLP%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/AUD%3DX/",
+      "retained": false
+    },
+    "CHF": {
+      "rate": 0.8725,
+      "quotedAt": "2026-12-17T00:09:02+00:00",
+      "delayed": false,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/CHF%3DX/",
       "retained": false
     },
     "BRL": {
-      "rate": 5.7725,
-      "quotedAt": "2026-12-16T17:59:14+00:00",
+      "rate": 5.7623,
+      "quotedAt": "2026-12-16T23:56:06+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BRL%3DX/",
       "retained": false
     },
     "CNY": {
-      "rate": 6.6995,
-      "quotedAt": "2026-12-16T17:56:24+00:00",
+      "rate": 6.7014,
+      "quotedAt": "2026-12-17T00:00:34+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CNY%3DX/",
       "retained": false
     },
-    "AED": {
-      "rate": 3.6728,
-      "quotedAt": "2026-12-16T17:59:13+00:00",
+    "CLP": {
+      "rate": 1015.33,
+      "quotedAt": "2026-12-16T23:56:06+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/AED%3DX/",
-      "retained": false
-    },
-    "AUD": {
-      "rate": 1.5671,
-      "quotedAt": "2026-12-16T17:57:46+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/AUD%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/CLP%3DX/",
       "retained": false
     },
     "COP": {
-      "rate": 3461.01,
-      "quotedAt": "2026-12-16T17:59:13+00:00",
+      "rate": 3471.82,
+      "quotedAt": "2026-12-17T00:02:54+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/COP%3DX/",
       "retained": false
     },
+    "AED": {
+      "rate": 3.6725,
+      "quotedAt": "2026-12-16T23:59:38+00:00",
+      "delayed": false,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/AED%3DX/",
+      "retained": false
+    },
     "CAD": {
-      "rate": 1.449,
-      "quotedAt": "2026-12-16T17:59:14+00:00",
+      "rate": 1.448,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CAD%3DX/",
       "retained": false
     },
-    "CHF": {
-      "rate": 0.8741,
-      "quotedAt": "2026-12-16T17:59:14+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/CHF%3DX/",
-      "retained": false
-    },
-    "EGP": {
-      "rate": 54.15,
-      "quotedAt": "2026-12-16T15:13:38+00:00",
-      "delayed": true,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/EGP%3DX/",
-      "retained": false
-    },
     "CZK": {
-      "rate": 22.9682,
-      "quotedAt": "2026-12-16T17:59:14+00:00",
+      "rate": 22.939,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CZK%3DX/",
       "retained": false
     },
     "DKK": {
-      "rate": 7.0087,
-      "quotedAt": "2026-12-16T17:59:15+00:00",
+      "rate": 7.0034,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/DKK%3DX/",
       "retained": false
     },
+    "EUR": {
+      "rate": 0.9367,
+      "quotedAt": "2026-12-17T00:08:43+00:00",
+      "delayed": false,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/EUR%3DX/",
+      "retained": false
+    },
+    "EGP": {
+      "rate": 54.15,
+      "quotedAt": "2026-12-16T23:15:12+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/EGP%3DX/",
+      "retained": false
+    },
+    "HUF": {
+      "rate": 343.528,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
+      "delayed": false,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/HUF%3DX/",
+      "retained": false
+    },
     "IDR": {
       "rate": 18345.0,
-      "quotedAt": "2026-12-16T14:33:25+00:00",
+      "quotedAt": "2026-12-16T23:15:12+00:00",
       "delayed": true,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/IDR%3DX/",
       "retained": false
     },
     "GBP": {
-      "rate": 0.7851,
-      "quotedAt": "2026-12-16T17:58:46+00:00",
+      "rate": 0.7836,
+      "quotedAt": "2026-12-17T00:08:43+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GBP%3DX/",
       "retained": false
     },
-    "EUR": {
-      "rate": 0.9372,
-      "quotedAt": "2026-12-16T17:58:46+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/EUR%3DX/",
-      "retained": false
-    },
     "INR": {
       "rate": 92.08,
-      "quotedAt": "2026-12-16T14:33:25+00:00",
+      "quotedAt": "2026-12-16T23:15:12+00:00",
       "delayed": true,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/INR%3DX/",
       "retained": false
     },
     "ILS": {
-      "rate": 3.3862,
-      "quotedAt": "2026-12-16T17:59:13+00:00",
+      "rate": 3.3789,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ILS%3DX/",
       "retained": false
     },
-    "HUF": {
-      "rate": 344.02,
-      "quotedAt": "2026-12-16T17:59:15+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/HUF%3DX/",
-      "retained": false
-    },
-    "MYR": {
-      "rate": 4.1775,
-      "quotedAt": "2026-12-16T14:33:25+00:00",
-      "delayed": true,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/MYR%3DX/",
-      "retained": false
-    },
-    "MXN": {
-      "rate": 20.0028,
-      "quotedAt": "2026-12-16T17:59:13+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/MXN%3DX/",
-      "retained": false
-    },
-    "KRW": {
-      "rate": 1357.52,
-      "quotedAt": "2026-12-16T17:59:11+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/KRW%3DX/",
-      "retained": false
-    },
-    "NGN": {
-      "rate": 1374.38,
-      "quotedAt": "2026-12-16T17:13:09+00:00",
-      "delayed": true,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/NGN%3DX/",
-      "retained": false
-    },
     "KZT": {
-      "rate": 466.69,
-      "quotedAt": "2026-12-16T17:59:09+00:00",
+      "rate": 467.74,
+      "quotedAt": "2026-12-17T00:08:37+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/KZT%3DX/",
       "retained": false
     },
-    "JPY": {
-      "rate": 162.258,
-      "quotedAt": "2026-12-16T17:59:14+00:00",
+    "MXN": {
+      "rate": 19.979,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/JPY%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/MXN%3DX/",
       "retained": false
     },
-    "NZD": {
-      "rate": 1.8803,
-      "quotedAt": "2026-12-16T17:57:46+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/NZD%3DX/",
-      "retained": false
-    },
-    "PEN": {
-      "rate": 3.4747,
-      "quotedAt": "2026-12-16T17:56:11+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/PEN%3DX/",
-      "retained": false
-    },
-    "QAR": {
-      "rate": 3.64,
-      "quotedAt": "2026-12-16T14:33:25+00:00",
+    "NGN": {
+      "rate": 1377.13,
+      "quotedAt": "2026-12-16T23:15:12+00:00",
       "delayed": true,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/QAR%3DX/",
-      "retained": false
-    },
-    "PKR": {
-      "rate": 275.9,
-      "quotedAt": "2026-12-16T14:33:25+00:00",
-      "delayed": true,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/PKR%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/NGN%3DX/",
       "retained": false
     },
     "NOK": {
-      "rate": 10.1612,
-      "quotedAt": "2026-12-16T17:59:14+00:00",
+      "rate": 10.1445,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NOK%3DX/",
       "retained": false
     },
-    "PHP": {
-      "rate": 64.138,
-      "quotedAt": "2026-12-16T17:57:17+00:00",
+    "MYR": {
+      "rate": 4.185,
+      "quotedAt": "2026-12-17T00:03:42+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/PHP%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/MYR%3DX/",
       "retained": false
     },
-    "RON": {
-      "rate": 4.974,
-      "quotedAt": "2026-12-14T20:50:48+00:00",
+    "PEN": {
+      "rate": 3.4686,
+      "quotedAt": "2026-12-16T23:47:57+00:00",
       "delayed": true,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/RON%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/PEN%3DX/",
       "retained": false
     },
-    "SAR": {
-      "rate": 3.7522,
-      "quotedAt": "2026-12-16T17:53:06+00:00",
+    "NZD": {
+      "rate": 1.8806,
+      "quotedAt": "2026-12-17T00:07:43+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/SAR%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/NZD%3DX/",
       "retained": false
     },
     "PLN": {
-      "rate": 4.1884,
-      "quotedAt": "2026-12-16T17:59:15+00:00",
+      "rate": 4.1849,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/PLN%3DX/",
       "retained": false
     },
+    "PKR": {
+      "rate": 275.9,
+      "quotedAt": "2026-12-16T23:15:12+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/PKR%3DX/",
+      "retained": false
+    },
+    "PHP": {
+      "rate": 64.04,
+      "quotedAt": "2026-12-16T21:10:47+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/PHP%3DX/",
+      "retained": false
+    },
+    "QAR": {
+      "rate": 3.64,
+      "quotedAt": "2026-12-16T23:15:12+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/QAR%3DX/",
+      "retained": false
+    },
+    "RON": {
+      "rate": 5.0,
+      "quotedAt": "2026-12-16T20:50:25+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/RON%3DX/",
+      "retained": false
+    },
     "SEK": {
-      "rate": 10.6713,
-      "quotedAt": "2026-12-16T17:59:15+00:00",
+      "rate": 10.6491,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SEK%3DX/",
       "retained": false
     },
-    "VND": {
-      "rate": 26062.0,
-      "quotedAt": "2026-12-16T14:33:25+00:00",
-      "delayed": true,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/VND%3DX/",
-      "retained": false
-    },
-    "TRY": {
-      "rate": 51.2688,
-      "quotedAt": "2026-12-16T17:59:15+00:00",
+    "SGD": {
+      "rate": 1.3038,
+      "quotedAt": "2026-12-17T00:09:03+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/TRY%3DX/",
-      "retained": false
-    },
-    "TWD": {
-      "rate": 33.111,
-      "quotedAt": "2026-12-16T17:59:12+00:00",
-      "delayed": false,
-      "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/TWD%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/SGD%3DX/",
       "retained": false
     },
     "THB": {
-      "rate": 34.02,
-      "quotedAt": "2026-12-16T17:59:08+00:00",
+      "rate": 33.96,
+      "quotedAt": "2026-12-17T00:08:56+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/THB%3DX/",
       "retained": false
     },
-    "TZS": {
-      "rate": 2689.0,
-      "quotedAt": "2026-12-16T14:33:25+00:00",
+    "TWD": {
+      "rate": 33.066,
+      "quotedAt": "2026-12-17T00:08:54+00:00",
+      "delayed": false,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/TWD%3DX/",
+      "retained": false
+    },
+    "TRY": {
+      "rate": 51.2225,
+      "quotedAt": "2026-12-17T00:09:04+00:00",
+      "delayed": false,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/TRY%3DX/",
+      "retained": false
+    },
+    "VND": {
+      "rate": 26062.0,
+      "quotedAt": "2026-12-16T23:15:12+00:00",
       "delayed": true,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/TZS%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/VND%3DX/",
       "retained": false
     },
     "ZAR": {
-      "rate": 17.7682,
-      "quotedAt": "2026-12-16T17:59:15+00:00",
+      "rate": 17.7043,
+      "quotedAt": "2026-12-17T00:09:04+00:00",
       "delayed": false,
       "provider": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ZAR%3DX/",
       "retained": false
     },
-    "SGD": {
-      "rate": 1.3016,
-      "quotedAt": "2026-12-16T06:36:02+00:00",
+    "TZS": {
+      "rate": 2689.0,
+      "quotedAt": "2026-12-16T23:15:12+00:00",
       "delayed": true,
       "provider": "Yahoo Finance",
-      "sourceUrl": "https://finance.yahoo.com/quote/SGD%3DX/",
+      "sourceUrl": "https://finance.yahoo.com/quote/TZS%3DX/",
+      "retained": false
+    },
+    "KRW": {
+      "rate": 1357.52,
+      "quotedAt": "2026-12-16T17:59:11+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "retained": true
+    },
+    "JPY": {
+      "rate": 162.258,
+      "quotedAt": "2026-12-16T17:59:14+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/JPY%3DX/",
+      "retained": true
+    },
+    "SAR": {
+      "rate": 3.7522,
+      "quotedAt": "2026-12-16T17:53:06+00:00",
+      "delayed": true,
+      "provider": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/quote/SAR%3DX/",
       "retained": true
     }
   },
   "errors": {
-    "SGD": "ValueError: 行情暂不可用"
+    "JPY": "ValueError: 行情暂不可用",
+    "KRW": "ValueError: 行情暂不可用",
+    "SAR": "ValueError: 行情暂不可用"
   },
   "provider": "Yahoo Finance",
   "providerUrl": "https://finance.yahoo.com/currencies/",
-  "usdtUsd": 0.99898,
+  "usdtUsd": 0.99886,
   "usdtQuote": {
-    "rate": 0.99898,
-    "quotedAt": "2026-12-16T17:59:15.256000+00:00",
+    "rate": 0.99886,
+    "quotedAt": "2026-12-17T00:08:49.556000+00:00",
     "delayed": false,
     "provider": "Binance.US",
     "sourceUrl": "https://api.binance.us/api/v3/trades?symbol=USDTUSD&limit=1",
     "symbol": "USDTUSD",
     "retained": false
   },
-  "fetchedAt": "2026-12-16T17:59:16.487029+00:00",
+  "fetchedAt": "2026-12-17T00:09:05.889869+00:00",
   "cache": {
     "status": "cached",
-    "savedAt": "2026-12-16T17:59:16.487041+00:00",
+    "savedAt": "2026-12-17T00:09:05.889898+00:00",
     "retained": [
-      "SGD"
+      "KRW",
+      "JPY",
+      "SAR"
     ]
   }
 }
