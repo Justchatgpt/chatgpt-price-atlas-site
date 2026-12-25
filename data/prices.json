@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "appId": "6448311069",
   "appName": "ChatGPT",
-  "scanStartedAt": "2026-12-25T06:07:34.178271+00:00",
-  "generatedAt": "2026-12-25T06:08:15.842378+00:00",
+  "scanStartedAt": "2026-12-25T13:53:20.506487+00:00",
+  "generatedAt": "2026-12-25T13:54:04.896307+00:00",
   "scope": {
     "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069?l=en-GB",
     "storefrontCount": 175,
@@ -15,7 +15,7 @@
       "name": "United Arab Emirates",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:46.734874+00:00",
+      "checkedAt": "2026-12-25T13:53:28.682780+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -120,14 +120,14 @@
       ],
       "currency": "AED",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:47.849663+00:00"
+      "priceObservedAt": "2026-12-25T13:53:29.380424+00:00"
     },
     {
       "code": "af",
       "name": "Afghanistan",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/af/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:48.009019+00:00",
+      "checkedAt": "2026-12-25T13:53:29.380477+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -232,14 +232,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:49.165978+00:00"
+      "priceObservedAt": "2026-12-25T13:53:30.075561+00:00"
     },
     {
       "code": "ag",
       "name": "Antigua and Barbuda",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ag/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:07.352614+00:00",
+      "checkedAt": "2026-12-25T13:53:42.617912+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -342,8 +342,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:08.494333+00:00"
     },
     {
@@ -351,7 +353,7 @@
       "name": "Anguilla",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ai/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:07.307223+00:00",
+      "checkedAt": "2026-12-25T13:53:42.328429+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -456,14 +458,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:08.505896+00:00"
+      "priceObservedAt": "2026-12-25T13:53:43.063458+00:00"
     },
     {
       "code": "al",
       "name": "Albania",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/al/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:55.705866+00:00",
+      "checkedAt": "2026-12-25T13:53:34.505270+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -568,14 +570,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:57.242568+00:00"
+      "priceObservedAt": "2026-12-25T13:53:35.538023+00:00"
     },
     {
       "code": "am",
       "name": "Armenia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/am/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:34.888333+00:00",
+      "checkedAt": "2026-12-25T13:53:20.874497+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -680,14 +682,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:36.500350+00:00"
+      "priceObservedAt": "2026-12-25T13:53:21.945812+00:00"
     },
     {
       "code": "ao",
       "name": "Angola",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ao/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:34.888003+00:00",
+      "checkedAt": "2026-12-25T13:53:20.874027+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -792,14 +794,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:36.045401+00:00"
+      "priceObservedAt": "2026-12-25T13:53:21.618351+00:00"
     },
     {
       "code": "ar",
       "name": "Argentina (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ar/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:07.583106+00:00",
+      "checkedAt": "2026-12-25T13:53:42.820383+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -904,14 +906,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:08.393412+00:00"
+      "priceObservedAt": "2026-12-25T13:53:43.318492+00:00"
     },
     {
       "code": "at",
       "name": "Österreich",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/at/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:56.022967+00:00",
+      "checkedAt": "2026-12-25T13:53:34.750323+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -1016,14 +1018,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:57.062779+00:00"
+      "priceObservedAt": "2026-12-25T13:53:35.290667+00:00"
     },
     {
       "code": "au",
       "name": "Australia",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/au/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:48.451106+00:00",
+      "checkedAt": "2026-12-25T13:53:29.491915+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -1128,14 +1130,14 @@
       ],
       "currency": "AUD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:49.495271+00:00"
+      "priceObservedAt": "2026-12-25T13:53:30.722120+00:00"
     },
     {
       "code": "az",
       "name": "Azerbaijan",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/az/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:34.888570+00:00",
+      "checkedAt": "2026-12-25T13:53:20.874778+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -1240,14 +1242,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:36.310139+00:00"
+      "priceObservedAt": "2026-12-25T13:53:21.965961+00:00"
     },
     {
       "code": "ba",
       "name": "Bosnia and Herzegovina",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ba/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:56.584550+00:00",
+      "checkedAt": "2026-12-25T13:53:34.883392+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -1352,14 +1354,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:58.104314+00:00"
+      "priceObservedAt": "2026-12-25T13:53:35.975943+00:00"
     },
     {
       "code": "bb",
       "name": "Barbados",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/bb/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:08.309704+00:00",
+      "checkedAt": "2026-12-25T13:53:43.232461+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -1462,8 +1464,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:09.469310+00:00"
     },
     {
@@ -1471,7 +1475,7 @@
       "name": "Belgium",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/be/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:56.536146+00:00",
+      "checkedAt": "2026-12-25T13:53:34.859797+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -1576,14 +1580,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:58.163839+00:00"
+      "priceObservedAt": "2026-12-25T13:53:35.868442+00:00"
     },
     {
       "code": "bf",
       "name": "Burkina Faso",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/bf/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:36.220714+00:00",
+      "checkedAt": "2026-12-25T13:53:21.618386+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -1688,25 +1692,15 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:37.319625+00:00"
+      "priceObservedAt": "2026-12-25T13:53:22.387396+00:00"
     },
     {
       "code": "bg",
       "name": "Bulgaria",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/bg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:57.029459+00:00",
+      "checkedAt": "2026-12-25T13:53:35.207393+00:00",
       "purchases": [
-        {
-          "name": "ChatGPT Pro 500",
-          "amount": 509.99,
-          "displayPrice": "509,99 €",
-          "period": null,
-          "key": "chatgpt-pro-500-1",
-          "ordinal": 1,
-          "sameNameCount": 1,
-          "family": "subscription"
-        },
         {
           "name": "ChatGPT Pro 200",
           "amount": 199.99,
@@ -1736,6 +1730,16 @@
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "subscription"
+        },
+        {
+          "name": "2500 Credits",
+          "amount": 90.0,
+          "displayPrice": "90,00 €",
+          "period": null,
+          "key": "2500-credits-1",
+          "ordinal": 1,
+          "sameNameCount": 1,
+          "family": "credits"
         },
         {
           "name": "1250 Credits",
@@ -1800,14 +1804,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:58.548648+00:00"
+      "priceObservedAt": "2026-12-25T13:53:36.343307+00:00"
     },
     {
       "code": "bh",
       "name": "Bahrain",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/bh/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:34.888841+00:00",
+      "checkedAt": "2026-12-25T13:53:20.875017+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -1912,14 +1916,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:36.031592+00:00"
+      "priceObservedAt": "2026-12-25T13:53:21.583179+00:00"
     },
     {
       "code": "bj",
       "name": "Benin",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/bj/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:36.031843+00:00",
+      "checkedAt": "2026-12-25T13:53:21.583482+00:00",
       "purchases": [
         {
           "name": "ChatGPT Plus",
@@ -2024,14 +2028,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:37.174210+00:00"
+      "priceObservedAt": "2026-12-25T13:53:22.324288+00:00"
     },
     {
       "code": "bm",
       "name": "Bermuda",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/bm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:08.494382+00:00",
+      "checkedAt": "2026-12-25T13:53:43.493080+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -2134,8 +2138,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:09.633293+00:00"
     },
     {
@@ -2143,7 +2149,7 @@
       "name": "Brunei Darussalam",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/bn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:48.780110+00:00",
+      "checkedAt": "2026-12-25T13:53:29.759889+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -2248,14 +2254,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:49.940101+00:00"
+      "priceObservedAt": "2026-12-25T13:53:30.825741+00:00"
     },
     {
       "code": "bo",
       "name": "Bolivia (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/bo/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:08.505933+00:00",
+      "checkedAt": "2026-12-25T13:53:47.484739+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -2358,8 +2364,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:09.281036+00:00"
     },
     {
@@ -2367,7 +2375,7 @@
       "name": "Brasil",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/br/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:08.867247+00:00",
+      "checkedAt": "2026-12-25T13:53:47.607365+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -2470,8 +2478,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "BRL",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:09.446215+00:00"
     },
     {
@@ -2479,7 +2489,7 @@
       "name": "Bahamas",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/bs/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:07.633034+00:00",
+      "checkedAt": "2026-12-25T13:53:43.063517+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -2582,8 +2592,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:08.867197+00:00"
     },
     {
@@ -2591,7 +2603,7 @@
       "name": "Bhutan",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/bt/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:48.523224+00:00",
+      "checkedAt": "2026-12-25T13:53:29.634679+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -2696,14 +2708,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:49.891178+00:00"
+      "priceObservedAt": "2026-12-25T13:53:30.349525+00:00"
     },
     {
       "code": "bw",
       "name": "Botswana",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/bw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:36.045457+00:00",
+      "checkedAt": "2026-12-25T13:53:21.601671+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -2808,14 +2820,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:37.394391+00:00"
+      "priceObservedAt": "2026-12-25T13:53:22.307066+00:00"
     },
     {
       "code": "by",
       "name": "Belarus",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/by/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:56.307340+00:00",
+      "checkedAt": "2026-12-25T13:53:34.799650+00:00",
       "purchases": [],
       "status": "unavailable",
       "httpStatus": 404,
@@ -2826,7 +2838,7 @@
       "name": "Belize",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/bz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:08.394050+00:00",
+      "checkedAt": "2026-12-25T13:53:43.318854+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -2929,8 +2941,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:09.621634+00:00"
     },
     {
@@ -2938,7 +2952,7 @@
       "name": "Canada (English)",
       "region": "The United States and Canada",
       "sourceUrl": "https://apps.apple.com/ca/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:14.431990+00:00",
+      "checkedAt": "2026-12-25T13:54:03.700249+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -3043,14 +3057,14 @@
       ],
       "currency": "CAD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:15.841148+00:00"
+      "priceObservedAt": "2026-12-25T13:54:04.894899+00:00"
     },
     {
       "code": "cd",
       "name": "Congo, The Democratic Republic Of The",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/cd/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:37.319682+00:00",
+      "checkedAt": "2026-12-25T13:53:22.369867+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -3103,6 +3117,16 @@
           "family": "credits"
         },
         {
+          "name": "500 Credits",
+          "amount": 20.0,
+          "displayPrice": "USD 20.00",
+          "period": null,
+          "key": "500-credits-1",
+          "ordinal": 1,
+          "sameNameCount": 1,
+          "family": "credits"
+        },
+        {
           "name": "ChatGPT Plus",
           "amount": 19.99,
           "displayPrice": "USD 19.99",
@@ -3111,16 +3135,6 @@
           "ordinal": 1,
           "sameNameCount": 2,
           "family": "subscription"
-        },
-        {
-          "name": "375 Credits",
-          "amount": 15.0,
-          "displayPrice": "USD 15.00",
-          "period": null,
-          "key": "375-credits-1",
-          "ordinal": 1,
-          "sameNameCount": 1,
-          "family": "credits"
         },
         {
           "name": "125 Credits",
@@ -3155,14 +3169,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:38.618664+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.080771+00:00"
     },
     {
       "code": "cg",
       "name": "Congo, Republic of",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/cg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:43.625002+00:00",
+      "checkedAt": "2026-12-25T13:53:26.615908+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -3267,14 +3281,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:44.786513+00:00"
+      "priceObservedAt": "2026-12-25T13:53:27.377811+00:00"
     },
     {
       "code": "ch",
       "name": "Schweiz",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ch/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:06.433975+00:00",
+      "checkedAt": "2026-12-25T13:53:41.971531+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -3379,14 +3393,14 @@
       ],
       "currency": "CHF",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:07.307101+00:00"
+      "priceObservedAt": "2026-12-25T13:53:42.617852+00:00"
     },
     {
       "code": "ci",
       "name": "Côte d’Ivoire",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ci/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:37.174268+00:00",
+      "checkedAt": "2026-12-25T13:53:22.324330+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -3491,14 +3505,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:37.896930+00:00"
+      "priceObservedAt": "2026-12-25T13:53:22.786248+00:00"
     },
     {
       "code": "cl",
       "name": "Chile (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/cl/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:09.469360+00:00",
+      "checkedAt": "2026-12-25T13:53:48.289872+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -3601,8 +3615,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "CLP",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:10.247525+00:00"
     },
     {
@@ -3610,7 +3626,7 @@
       "name": "Cameroun",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/cm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:36.310461+00:00",
+      "checkedAt": "2026-12-25T13:53:21.946145+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -3715,14 +3731,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:37.042576+00:00"
+      "priceObservedAt": "2026-12-25T13:53:22.369831+00:00"
     },
     {
       "code": "cn",
       "name": "中国大陆",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/cn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:49.166031+00:00",
+      "checkedAt": "2026-12-25T13:53:30.075596+00:00",
       "purchases": [],
       "status": "unavailable",
       "httpStatus": 404,
@@ -3733,7 +3749,7 @@
       "name": "Colombia (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/co/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:09.622077+00:00",
+      "checkedAt": "2026-12-25T13:53:52.034938+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -3836,8 +3852,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "COP",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:10.450959+00:00"
     },
     {
@@ -3845,7 +3863,7 @@
       "name": "Costa Rica (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/cr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:09.633328+00:00",
+      "checkedAt": "2026-12-25T13:53:52.151969+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -3948,8 +3966,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:10.589781+00:00"
     },
     {
@@ -3957,7 +3977,7 @@
       "name": "Cape Verde",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/cv/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:36.500655+00:00",
+      "checkedAt": "2026-12-25T13:53:21.966006+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4062,14 +4082,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:37.634413+00:00"
+      "priceObservedAt": "2026-12-25T13:53:22.624234+00:00"
     },
     {
       "code": "cy",
       "name": "Cyprus",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/cy/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:57.242615+00:00",
+      "checkedAt": "2026-12-25T13:53:35.538676+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4174,14 +4194,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:58.934625+00:00"
+      "priceObservedAt": "2026-12-25T13:53:36.597830+00:00"
     },
     {
       "code": "cz",
       "name": "Czechia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/cz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:58.104362+00:00",
+      "checkedAt": "2026-12-25T13:53:35.869083+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4286,14 +4306,14 @@
       ],
       "currency": "CZK",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:59.516165+00:00"
+      "priceObservedAt": "2026-12-25T13:53:36.948577+00:00"
     },
     {
       "code": "de",
       "name": "Deutschland",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/de/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:59.681244+00:00",
+      "checkedAt": "2026-12-25T13:53:37.048246+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -4398,14 +4418,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:00.673113+00:00"
+      "priceObservedAt": "2026-12-25T13:53:37.650527+00:00"
     },
     {
       "code": "dk",
       "name": "Denmark",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/dk/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:58.163887+00:00",
+      "checkedAt": "2026-12-25T13:53:35.976628+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4510,14 +4530,14 @@
       ],
       "currency": "DKK",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:59.681193+00:00"
+      "priceObservedAt": "2026-12-25T13:53:37.048188+00:00"
     },
     {
       "code": "dm",
       "name": "Dominica",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/dm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:10.248264+00:00",
+      "checkedAt": "2026-12-25T13:53:52.342365+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4620,8 +4640,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:11.408492+00:00"
     },
     {
@@ -4629,7 +4651,7 @@
       "name": "República Dominicana",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/do/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:10.451009+00:00",
+      "checkedAt": "2026-12-25T13:53:52.584308+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4732,8 +4754,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:11.229544+00:00"
     },
     {
@@ -4741,7 +4765,7 @@
       "name": "Algeria",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/dz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:34.887664+00:00",
+      "checkedAt": "2026-12-25T13:53:20.873700+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4846,14 +4870,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:36.220647+00:00"
+      "priceObservedAt": "2026-12-25T13:53:21.601632+00:00"
     },
     {
       "code": "ec",
       "name": "Ecuador (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ec/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:10.463325+00:00",
+      "checkedAt": "2026-12-25T13:53:52.837364+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -4956,8 +4980,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:11.204798+00:00"
     },
     {
@@ -4965,7 +4991,7 @@
       "name": "Estonia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ee/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:58.548697+00:00",
+      "checkedAt": "2026-12-25T13:53:36.343361+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -5070,14 +5096,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:00.105517+00:00"
+      "priceObservedAt": "2026-12-25T13:53:37.572112+00:00"
     },
     {
       "code": "eg",
       "name": "Egypt",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/eg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:37.394451+00:00",
+      "checkedAt": "2026-12-25T13:53:22.387435+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -5182,14 +5208,14 @@
       ],
       "currency": "EGP",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:38.681983+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.090681+00:00"
     },
     {
       "code": "es",
       "name": "España",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/es/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:05.570245+00:00",
+      "checkedAt": "2026-12-25T13:53:41.432417+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -5294,14 +5320,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:06.394903+00:00"
+      "priceObservedAt": "2026-12-25T13:53:41.971467+00:00"
     },
     {
       "code": "fi",
       "name": "Finland",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/fi/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:58.579239+00:00",
+      "checkedAt": "2026-12-25T13:53:36.382517+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -5406,14 +5432,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:00.013062+00:00"
+      "priceObservedAt": "2026-12-25T13:53:37.530414+00:00"
     },
     {
       "code": "fj",
       "name": "Fiji",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/fj/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:49.376777+00:00",
+      "checkedAt": "2026-12-25T13:53:30.140771+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -5518,14 +5544,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:50.644157+00:00"
+      "priceObservedAt": "2026-12-25T13:53:30.882150+00:00"
     },
     {
       "code": "fm",
       "name": "Micronesia, Federated States of",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/fm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:51.496046+00:00",
+      "checkedAt": "2026-12-25T13:53:31.856619+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -5630,14 +5656,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:52.657602+00:00"
+      "priceObservedAt": "2026-12-25T13:53:32.586881+00:00"
     },
     {
       "code": "fr",
       "name": "France (Français)",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/fr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:58.934675+00:00",
+      "checkedAt": "2026-12-25T13:53:36.597878+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -5742,14 +5768,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:59.813577+00:00"
+      "priceObservedAt": "2026-12-25T13:53:37.122943+00:00"
     },
     {
       "code": "ga",
       "name": "Gabon",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ga/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:37.896983+00:00",
+      "checkedAt": "2026-12-25T13:53:22.786305+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -5854,14 +5880,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:38.572487+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.233086+00:00"
     },
     {
       "code": "gb",
       "name": "United Kingdom",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/gb/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:06.719592+00:00",
+      "checkedAt": "2026-12-25T13:53:42.306961+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -5966,14 +5992,14 @@
       ],
       "currency": "GBP",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:07.632977+00:00"
+      "priceObservedAt": "2026-12-25T13:53:43.492531+00:00"
     },
     {
       "code": "gd",
       "name": "Grenada",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/gd/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:10.590348+00:00",
+      "checkedAt": "2026-12-25T13:53:56.703081+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -6078,14 +6104,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:11.698779+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.079151+00:00"
     },
     {
       "code": "ge",
       "name": "Georgia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ge/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:59.516214+00:00",
+      "checkedAt": "2026-12-25T13:53:36.948638+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -6128,11 +6154,11 @@
           "family": "subscription"
         },
         {
-          "name": "1250 Credits",
-          "amount": 59.0,
-          "displayPrice": "USD 59.00",
+          "name": "2500 Credits",
+          "amount": 106.99,
+          "displayPrice": "USD 106.99",
           "period": null,
-          "key": "1250-credits-1",
+          "key": "2500-credits-1",
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "credits"
@@ -6190,14 +6216,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:01.068468+00:00"
+      "priceObservedAt": "2026-12-25T13:53:38.015981+00:00"
     },
     {
       "code": "gh",
       "name": "Ghana",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/gh/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:38.572546+00:00",
+      "checkedAt": "2026-12-25T13:53:23.080809+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -6302,14 +6328,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:39.682474+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.805817+00:00"
     },
     {
       "code": "gm",
       "name": "Gambia",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/gm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:38.181933+00:00",
+      "checkedAt": "2026-12-25T13:53:23.045617+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -6362,6 +6388,16 @@
           "family": "credits"
         },
         {
+          "name": "500 Credits",
+          "amount": 20.0,
+          "displayPrice": "USD 20.00",
+          "period": null,
+          "key": "500-credits-1",
+          "ordinal": 1,
+          "sameNameCount": 1,
+          "family": "credits"
+        },
+        {
           "name": "ChatGPT Plus",
           "amount": 19.99,
           "displayPrice": "USD 19.99",
@@ -6377,16 +6413,6 @@
           "displayPrice": "USD 15.00",
           "period": null,
           "key": "375-credits-1",
-          "ordinal": 1,
-          "sameNameCount": 1,
-          "family": "credits"
-        },
-        {
-          "name": "250 Credits, $10",
-          "amount": 10.0,
-          "displayPrice": "USD 10.00",
-          "period": null,
-          "key": "250-credits-10-1",
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "credits"
@@ -6414,14 +6440,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:39.327617+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.852812+00:00"
     },
     {
       "code": "gr",
       "name": "Greece",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/gr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:59.813635+00:00",
+      "checkedAt": "2026-12-25T13:53:37.123293+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -6526,14 +6552,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:01.271235+00:00"
+      "priceObservedAt": "2026-12-25T13:53:38.138991+00:00"
     },
     {
       "code": "gt",
       "name": "Guatemala (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/gt/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:11.204857+00:00",
+      "checkedAt": "2026-12-25T13:53:56.890143+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -6638,14 +6664,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:11.881668+00:00"
+      "priceObservedAt": "2026-12-25T13:54:01.913833+00:00"
     },
     {
       "code": "gw",
       "name": "Guinea-Bissau",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/gw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:38.618712+00:00",
+      "checkedAt": "2026-12-25T13:53:23.090710+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -6750,14 +6776,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:39.793927+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.834686+00:00"
     },
     {
       "code": "gy",
       "name": "Guyana",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/gy/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:11.230205+00:00",
+      "checkedAt": "2026-12-25T13:53:57.131091+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -6862,14 +6888,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:12.473954+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.398856+00:00"
     },
     {
       "code": "hk",
       "name": "香港",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/hk/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:49.495609+00:00",
+      "checkedAt": "2026-12-25T13:53:30.349576+00:00",
       "purchases": [],
       "status": "unavailable",
       "httpStatus": 404,
@@ -6880,7 +6906,7 @@
       "name": "Honduras (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/hn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:11.345848+00:00",
+      "checkedAt": "2026-12-25T13:53:57.393001+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -6985,14 +7011,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:12.090171+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.412647+00:00"
     },
     {
       "code": "hr",
       "name": "Croatia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/hr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:57.062837+00:00",
+      "checkedAt": "2026-12-25T13:53:35.290717+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -7097,14 +7123,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:58.579195+00:00"
+      "priceObservedAt": "2026-12-25T13:53:36.382472+00:00"
     },
     {
       "code": "hu",
       "name": "Hungary",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/hu/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:00.013115+00:00",
+      "checkedAt": "2026-12-25T13:53:37.530473+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -7209,14 +7235,14 @@
       ],
       "currency": "HUF",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:01.475964+00:00"
+      "priceObservedAt": "2026-12-25T13:53:38.603103+00:00"
     },
     {
       "code": "id",
       "name": "Indonesia (English)",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/id/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:49.709249+00:00",
+      "checkedAt": "2026-12-25T13:53:30.408255+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -7321,14 +7347,14 @@
       ],
       "currency": "IDR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:50.936375+00:00"
+      "priceObservedAt": "2026-12-25T13:53:31.401756+00:00"
     },
     {
       "code": "ie",
       "name": "Ireland",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ie/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:00.673163+00:00",
+      "checkedAt": "2026-12-25T13:53:37.650885+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -7433,15 +7459,25 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:02.223733+00:00"
+      "priceObservedAt": "2026-12-25T13:53:38.741666+00:00"
     },
     {
       "code": "il",
       "name": "Israel",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/il/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:39.327677+00:00",
+      "checkedAt": "2026-12-25T13:53:23.805880+00:00",
       "purchases": [
+        {
+          "name": "ChatGPT Pro 500",
+          "amount": 1549.9,
+          "displayPrice": "₪1,549.90",
+          "period": null,
+          "key": "chatgpt-pro-500-1",
+          "ordinal": 1,
+          "sameNameCount": 1,
+          "family": "subscription"
+        },
         {
           "name": "ChatGPT Pro 200",
           "amount": 699.9,
@@ -7471,16 +7507,6 @@
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "subscription"
-        },
-        {
-          "name": "2500 Credits",
-          "amount": 289.0,
-          "displayPrice": "₪289.00",
-          "period": null,
-          "key": "2500-credits-1",
-          "ordinal": 1,
-          "sameNameCount": 1,
-          "family": "credits"
         },
         {
           "name": "1250 Credits",
@@ -7545,14 +7571,14 @@
       ],
       "currency": "ILS",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:40.919704+00:00"
+      "priceObservedAt": "2026-12-25T13:53:24.997222+00:00"
     },
     {
       "code": "in",
       "name": "India",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/in/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:38.682026+00:00",
+      "checkedAt": "2026-12-25T13:53:23.233133+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -7657,14 +7683,14 @@
       ],
       "currency": "INR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:39.660646+00:00"
+      "priceObservedAt": "2026-12-25T13:53:24.453897+00:00"
     },
     {
       "code": "iq",
       "name": "Iraq",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/iq/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:38.751534+00:00",
+      "checkedAt": "2026-12-25T13:53:23.394574+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -7769,14 +7795,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:40.128431+00:00"
+      "priceObservedAt": "2026-12-25T13:53:24.037109+00:00"
     },
     {
       "code": "is",
       "name": "Iceland",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/is/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:00.105569+00:00",
+      "checkedAt": "2026-12-25T13:53:37.572163+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -7881,14 +7907,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:01.629282+00:00"
+      "priceObservedAt": "2026-12-25T13:53:38.661871+00:00"
     },
     {
       "code": "it",
       "name": "Italia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/it/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:01.068521+00:00",
+      "checkedAt": "2026-12-25T13:53:38.016039+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -7993,14 +8019,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:01.896633+00:00"
+      "priceObservedAt": "2026-12-25T13:53:38.585972+00:00"
     },
     {
       "code": "jm",
       "name": "Jamaica",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/jm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:11.408545+00:00",
+      "checkedAt": "2026-12-25T13:54:01.554418+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -8105,14 +8131,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:12.518688+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.269731+00:00"
     },
     {
       "code": "jo",
       "name": "Jordan",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/jo/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:39.660703+00:00",
+      "checkedAt": "2026-12-25T13:53:23.834726+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -8217,14 +8243,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:40.778165+00:00"
+      "priceObservedAt": "2026-12-25T13:53:24.643318+00:00"
     },
     {
       "code": "jp",
       "name": "日本",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/jp/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:49.891223+00:00",
+      "checkedAt": "2026-12-25T13:53:30.722787+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -8289,14 +8315,14 @@
       ],
       "currency": "JPY",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:50.916629+00:00"
+      "priceObservedAt": "2026-12-25T13:53:31.248478+00:00"
     },
     {
       "code": "ke",
       "name": "Kenya",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ke/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:39.682525+00:00",
+      "checkedAt": "2026-12-25T13:53:23.852846+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -8401,14 +8427,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:40.799112+00:00"
+      "priceObservedAt": "2026-12-25T13:53:24.568573+00:00"
     },
     {
       "code": "kg",
       "name": "Kyrgyzstan",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/kg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:50.644212+00:00",
+      "checkedAt": "2026-12-25T13:53:30.882188+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -8513,14 +8539,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:52.099106+00:00"
+      "priceObservedAt": "2026-12-25T13:53:31.932667+00:00"
     },
     {
       "code": "kh",
       "name": "Cambodia",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/kh/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:49.005966+00:00",
+      "checkedAt": "2026-12-25T13:53:30.052751+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -8625,14 +8651,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:50.140633+00:00"
+      "priceObservedAt": "2026-12-25T13:53:30.804568+00:00"
     },
     {
       "code": "kn",
       "name": "St. Kitts and Nevis",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/kn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:12.841757+00:00",
+      "checkedAt": "2026-12-25T13:54:02.773485+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -8737,14 +8763,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:13.980666+00:00"
+      "priceObservedAt": "2026-12-25T13:54:03.484264+00:00"
     },
     {
       "code": "kr",
       "name": "대한민국",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/kr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:50.140688+00:00",
+      "checkedAt": "2026-12-25T13:53:30.826273+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -8849,14 +8875,14 @@
       ],
       "currency": "KRW",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:50.793841+00:00"
+      "priceObservedAt": "2026-12-25T13:53:31.109392+00:00"
     },
     {
       "code": "kw",
       "name": "Kuwait",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/kw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:39.793986+00:00",
+      "checkedAt": "2026-12-25T13:53:24.037167+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -8899,11 +8925,11 @@
           "family": "subscription"
         },
         {
-          "name": "2500 Credits",
-          "amount": 90.0,
-          "displayPrice": "$90.00",
+          "name": "1250 Credits",
+          "amount": 50.0,
+          "displayPrice": "$50.00",
           "period": null,
-          "key": "2500-credits-1",
+          "key": "1250-credits-1",
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "credits"
@@ -8961,14 +8987,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:40.966002+00:00"
+      "priceObservedAt": "2026-12-25T13:53:24.787151+00:00"
     },
     {
       "code": "ky",
       "name": "Cayman Islands",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ky/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:09.446264+00:00",
+      "checkedAt": "2026-12-25T13:53:48.040624+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -9071,8 +9097,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:10.560907+00:00"
     },
     {
@@ -9080,7 +9108,7 @@
       "name": "Kazakhstan",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/kz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:49.940153+00:00",
+      "checkedAt": "2026-12-25T13:53:30.804627+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -9185,14 +9213,14 @@
       ],
       "currency": "KZT",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:51.495985+00:00"
+      "priceObservedAt": "2026-12-25T13:53:31.856271+00:00"
     },
     {
       "code": "la",
       "name": "Lao People's Democratic Republic",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/la/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:50.793891+00:00",
+      "checkedAt": "2026-12-25T13:53:31.109445+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -9297,14 +9325,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:52.040258+00:00"
+      "priceObservedAt": "2026-12-25T13:53:31.953120+00:00"
     },
     {
       "code": "lb",
       "name": "Lebanon",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/lb/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:40.128492+00:00",
+      "checkedAt": "2026-12-25T13:53:24.453949+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -9409,14 +9437,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:41.264204+00:00"
+      "priceObservedAt": "2026-12-25T13:53:25.172539+00:00"
     },
     {
       "code": "lc",
       "name": "Saint Lucia",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/lc/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:12.956513+00:00",
+      "checkedAt": "2026-12-25T13:54:02.808990+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -9521,14 +9549,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:14.339644+00:00"
+      "priceObservedAt": "2026-12-25T13:54:03.577422+00:00"
     },
     {
       "code": "lk",
       "name": "Sri Lanka",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/lk/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:45.541262+00:00",
+      "checkedAt": "2026-12-25T13:53:27.631703+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -9633,14 +9661,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:46.734323+00:00"
+      "priceObservedAt": "2026-12-25T13:53:28.682720+00:00"
     },
     {
       "code": "lr",
       "name": "Liberia",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/lr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:40.778218+00:00",
+      "checkedAt": "2026-12-25T13:53:24.568626+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -9745,14 +9773,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:41.906047+00:00"
+      "priceObservedAt": "2026-12-25T13:53:25.295130+00:00"
     },
     {
       "code": "lt",
       "name": "Lithuania",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/lt/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:01.629338+00:00",
+      "checkedAt": "2026-12-25T13:53:38.603142+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -9857,14 +9885,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:03.139543+00:00"
+      "priceObservedAt": "2026-12-25T13:53:39.750726+00:00"
     },
     {
       "code": "lu",
       "name": "Luxembourg (English)",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/lu/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:01.896686+00:00",
+      "checkedAt": "2026-12-25T13:53:38.661926+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -9969,14 +9997,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:03.448996+00:00"
+      "priceObservedAt": "2026-12-25T13:53:39.734629+00:00"
     },
     {
       "code": "lv",
       "name": "Latvia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/lv/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:01.476018+00:00",
+      "checkedAt": "2026-12-25T13:53:38.586032+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -10081,14 +10109,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:03.060560+00:00"
+      "priceObservedAt": "2026-12-25T13:53:39.717793+00:00"
     },
     {
       "code": "ly",
       "name": "Libya",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ly/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:40.799169+00:00",
+      "checkedAt": "2026-12-25T13:53:24.643360+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -10193,14 +10221,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:41.893545+00:00"
+      "priceObservedAt": "2026-12-25T13:53:25.364563+00:00"
     },
     {
       "code": "ma",
       "name": "Morocco",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ma/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:42.026036+00:00",
+      "checkedAt": "2026-12-25T13:53:25.500572+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -10305,14 +10333,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:43.128965+00:00"
+      "priceObservedAt": "2026-12-25T13:53:26.187491+00:00"
     },
     {
       "code": "md",
       "name": "Moldova, Republic Of",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/md/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:02.790069+00:00",
+      "checkedAt": "2026-12-25T13:53:39.379396+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -10417,14 +10445,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:04.261919+00:00"
+      "priceObservedAt": "2026-12-25T13:53:40.532606+00:00"
     },
     {
       "code": "me",
       "name": "Montenegro",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/me/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:03.060609+00:00",
+      "checkedAt": "2026-12-25T13:53:39.718497+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -10529,14 +10557,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:04.663314+00:00"
+      "priceObservedAt": "2026-12-25T13:53:40.696539+00:00"
     },
     {
       "code": "mg",
       "name": "Madagascar",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/mg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:40.919764+00:00",
+      "checkedAt": "2026-12-25T13:53:24.787203+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -10569,21 +10597,21 @@
           "family": "subscription"
         },
         {
-          "name": "2500 Credits",
-          "amount": 90.0,
-          "displayPrice": "USD 90.00",
-          "period": null,
-          "key": "2500-credits-1",
-          "ordinal": 1,
-          "sameNameCount": 1,
-          "family": "credits"
-        },
-        {
           "name": "1250 Credits",
           "amount": 50.0,
           "displayPrice": "USD 50.00",
           "period": null,
           "key": "1250-credits-1",
+          "ordinal": 1,
+          "sameNameCount": 1,
+          "family": "credits"
+        },
+        {
+          "name": "500 Credits",
+          "amount": 20.0,
+          "displayPrice": "USD 20.00",
+          "period": null,
+          "key": "500-credits-1",
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "credits"
@@ -10641,14 +10669,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:42.025984+00:00"
+      "priceObservedAt": "2026-12-25T13:53:25.500514+00:00"
     },
     {
       "code": "mk",
       "name": "North Macedonia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/mk/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:03.449045+00:00",
+      "checkedAt": "2026-12-25T13:53:39.750756+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -10753,14 +10781,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:04.957869+00:00"
+      "priceObservedAt": "2026-12-25T13:53:40.852480+00:00"
     },
     {
       "code": "ml",
       "name": "Mali",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ml/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:41.264262+00:00",
+      "checkedAt": "2026-12-25T13:53:25.172592+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -10865,14 +10893,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:42.394856+00:00"
+      "priceObservedAt": "2026-12-25T13:53:25.922122+00:00"
     },
     {
       "code": "mm",
       "name": "Myanmar",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/mm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:52.099161+00:00",
+      "checkedAt": "2026-12-25T13:53:31.953758+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -10977,14 +11005,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:53.693296+00:00"
+      "priceObservedAt": "2026-12-25T13:53:32.815079+00:00"
     },
     {
       "code": "mn",
       "name": "Mongolia",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/mn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:52.040308+00:00",
+      "checkedAt": "2026-12-25T13:53:31.932714+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -11089,14 +11117,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:53.225066+00:00"
+      "priceObservedAt": "2026-12-25T13:53:32.713858+00:00"
     },
     {
       "code": "mo",
       "name": "澳門",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/mo/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:50.916682+00:00",
+      "checkedAt": "2026-12-25T13:53:31.248526+00:00",
       "purchases": [],
       "status": "unavailable",
       "httpStatus": 404,
@@ -11107,7 +11135,7 @@
       "name": "Mauritania",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/mr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:41.893602+00:00",
+      "checkedAt": "2026-12-25T13:53:25.295185+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -11212,14 +11240,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:43.032070+00:00"
+      "priceObservedAt": "2026-12-25T13:53:25.949615+00:00"
     },
     {
       "code": "ms",
       "name": "Montserrat",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ms/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:11.881720+00:00",
+      "checkedAt": "2026-12-25T13:54:02.079228+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -11324,14 +11352,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:12.956465+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.808945+00:00"
     },
     {
       "code": "mt",
       "name": "Malta",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/mt/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:02.223784+00:00",
+      "checkedAt": "2026-12-25T13:53:38.741718+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -11436,14 +11464,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:03.682652+00:00"
+      "priceObservedAt": "2026-12-25T13:53:39.961387+00:00"
     },
     {
       "code": "mu",
       "name": "Mauritius",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/mu/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:41.906093+00:00",
+      "checkedAt": "2026-12-25T13:53:25.364613+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -11548,14 +11576,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:43.332167+00:00"
+      "priceObservedAt": "2026-12-25T13:53:26.045005+00:00"
     },
     {
       "code": "mv",
       "name": "Maldives",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/mv/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:51.084065+00:00",
+      "checkedAt": "2026-12-25T13:53:31.401810+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -11660,14 +11688,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:52.264767+00:00"
+      "priceObservedAt": "2026-12-25T13:53:32.400036+00:00"
     },
     {
       "code": "mw",
       "name": "Malawi",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/mw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:40.966061+00:00",
+      "checkedAt": "2026-12-25T13:53:24.997272+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -11772,14 +11800,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:42.074874+00:00"
+      "priceObservedAt": "2026-12-25T13:53:25.775629+00:00"
     },
     {
       "code": "mx",
       "name": "México",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/mx/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:11.698849+00:00",
+      "checkedAt": "2026-12-25T13:54:01.914565+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -11884,14 +11912,14 @@
       ],
       "currency": "MXN",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:12.552738+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.547682+00:00"
     },
     {
       "code": "my",
       "name": "Malaysia (English)",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/my/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:50.936432+00:00",
+      "checkedAt": "2026-12-25T13:53:31.344882+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -11996,14 +12024,14 @@
       ],
       "currency": "MYR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:52.114629+00:00"
+      "priceObservedAt": "2026-12-25T13:53:32.177911+00:00"
     },
     {
       "code": "mz",
       "name": "Mozambique",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/mz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:42.074926+00:00",
+      "checkedAt": "2026-12-25T13:53:25.775682+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -12108,14 +12136,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:43.282047+00:00"
+      "priceObservedAt": "2026-12-25T13:53:26.490436+00:00"
     },
     {
       "code": "na",
       "name": "Namibia",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/na/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:42.394915+00:00",
+      "checkedAt": "2026-12-25T13:53:25.922176+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -12220,14 +12248,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:43.624949+00:00"
+      "priceObservedAt": "2026-12-25T13:53:26.615862+00:00"
     },
     {
       "code": "ne",
       "name": "Niger (English)",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ne/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:43.032123+00:00",
+      "checkedAt": "2026-12-25T13:53:25.949658+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -12332,14 +12360,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:44.220526+00:00"
+      "priceObservedAt": "2026-12-25T13:53:26.633878+00:00"
     },
     {
       "code": "ng",
       "name": "Nigeria",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ng/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:43.129014+00:00",
+      "checkedAt": "2026-12-25T13:53:26.045075+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -12444,14 +12472,14 @@
       ],
       "currency": "NGN",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:44.317649+00:00"
+      "priceObservedAt": "2026-12-25T13:53:26.773369+00:00"
     },
     {
       "code": "ni",
       "name": "Nicaragua (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ni/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:12.090638+00:00",
+      "checkedAt": "2026-12-25T13:54:02.269788+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -12556,14 +12584,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:12.841706+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.773424+00:00"
     },
     {
       "code": "nl",
       "name": "Nederland",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/nl/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:03.139598+00:00",
+      "checkedAt": "2026-12-25T13:53:39.734665+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -12668,14 +12696,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:04.027512+00:00"
+      "priceObservedAt": "2026-12-25T13:53:40.363199+00:00"
     },
     {
       "code": "no",
       "name": "Norway",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/no/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:03.682702+00:00",
+      "checkedAt": "2026-12-25T13:53:39.962168+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -12780,14 +12808,14 @@
       ],
       "currency": "NOK",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:05.144037+00:00"
+      "priceObservedAt": "2026-12-25T13:53:41.079036+00:00"
     },
     {
       "code": "np",
       "name": "Nepal",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/np/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:52.264828+00:00",
+      "checkedAt": "2026-12-25T13:53:32.400096+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -12892,14 +12920,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:53.388459+00:00"
+      "priceObservedAt": "2026-12-25T13:53:33.164840+00:00"
     },
     {
       "code": "nr",
       "name": "Nauru",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/nr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:52.114666+00:00",
+      "checkedAt": "2026-12-25T13:53:32.177975+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -13004,14 +13032,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:53.377213+00:00"
+      "priceObservedAt": "2026-12-25T13:53:32.831166+00:00"
     },
     {
       "code": "nz",
       "name": "New Zealand",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/nz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:52.657653+00:00",
+      "checkedAt": "2026-12-25T13:53:32.586930+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -13116,14 +13144,14 @@
       ],
       "currency": "NZD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:53.704759+00:00"
+      "priceObservedAt": "2026-12-25T13:53:33.327319+00:00"
     },
     {
       "code": "om",
       "name": "Oman",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/om/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:43.282097+00:00",
+      "checkedAt": "2026-12-25T13:53:26.187541+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -13228,14 +13256,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:44.382409+00:00"
+      "priceObservedAt": "2026-12-25T13:53:26.950246+00:00"
     },
     {
       "code": "pa",
       "name": "Panamá",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/pa/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:12.474003+00:00",
+      "checkedAt": "2026-12-25T13:54:02.398906+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -13340,14 +13368,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:13.199837+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.857056+00:00"
     },
     {
       "code": "pe",
       "name": "Perú",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/pe/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:12.553247+00:00",
+      "checkedAt": "2026-12-25T13:54:02.548083+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -13452,14 +13480,14 @@
       ],
       "currency": "PEN",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:13.338854+00:00"
+      "priceObservedAt": "2026-12-25T13:54:03.013716+00:00"
     },
     {
       "code": "pg",
       "name": "Papua New Guinea",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/pg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:53.388497+00:00",
+      "checkedAt": "2026-12-25T13:53:32.831201+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -13564,15 +13592,25 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:54.560888+00:00"
+      "priceObservedAt": "2026-12-25T13:53:33.616983+00:00"
     },
     {
       "code": "ph",
       "name": "Philippines",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/ph/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:53.693347+00:00",
+      "checkedAt": "2026-12-25T13:53:33.164892+00:00",
       "purchases": [
+        {
+          "name": "ChatGPT Pro 500",
+          "amount": 32490.0,
+          "displayPrice": "₱ 32,490.00",
+          "period": null,
+          "key": "chatgpt-pro-500-1",
+          "ordinal": 1,
+          "sameNameCount": 1,
+          "family": "subscription"
+        },
         {
           "name": "ChatGPT Pro 200",
           "amount": 9990.0,
@@ -13609,16 +13647,6 @@
           "displayPrice": "₱ 5,700.00",
           "period": null,
           "key": "2500-credits-1",
-          "ordinal": 1,
-          "sameNameCount": 1,
-          "family": "credits"
-        },
-        {
-          "name": "1250 Credits",
-          "amount": 3190.0,
-          "displayPrice": "₱ 3,190.00",
-          "period": null,
-          "key": "1250-credits-1",
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "credits"
@@ -13676,14 +13704,14 @@
       ],
       "currency": "PHP",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:55.054444+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.054518+00:00"
     },
     {
       "code": "pk",
       "name": "Pakistan",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:53.225118+00:00",
+      "checkedAt": "2026-12-25T13:53:32.713909+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -13788,14 +13816,14 @@
       ],
       "currency": "PKR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:54.425140+00:00"
+      "priceObservedAt": "2026-12-25T13:53:33.417160+00:00"
     },
     {
       "code": "pl",
       "name": "Poland",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/pl/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:04.027569+00:00",
+      "checkedAt": "2026-12-25T13:53:40.363259+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -13900,14 +13928,14 @@
       ],
       "currency": "PLN",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:05.570194+00:00"
+      "priceObservedAt": "2026-12-25T13:53:41.432367+00:00"
     },
     {
       "code": "pt",
       "name": "Portugal (Português)",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/pt/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:04.261973+00:00",
+      "checkedAt": "2026-12-25T13:53:40.533414+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -14012,14 +14040,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:05.104834+00:00"
+      "priceObservedAt": "2026-12-25T13:53:41.188075+00:00"
     },
     {
       "code": "pw",
       "name": "Palau",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/pw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:53.377262+00:00",
+      "checkedAt": "2026-12-25T13:53:32.815132+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -14124,14 +14152,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:54.611429+00:00"
+      "priceObservedAt": "2026-12-25T13:53:33.721796+00:00"
     },
     {
       "code": "py",
       "name": "Paraguay (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/py/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:12.518738+00:00",
+      "checkedAt": "2026-12-25T13:54:02.412684+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -14236,14 +14264,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:13.270547+00:00"
+      "priceObservedAt": "2026-12-25T13:54:02.991591+00:00"
     },
     {
       "code": "qa",
       "name": "Qatar",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/qa/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:43.332216+00:00",
+      "checkedAt": "2026-12-25T13:53:26.490485+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -14348,14 +14376,14 @@
       ],
       "currency": "QAR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:44.428570+00:00"
+      "priceObservedAt": "2026-12-25T13:53:27.236449+00:00"
     },
     {
       "code": "ro",
       "name": "Romania",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ro/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:04.663368+00:00",
+      "checkedAt": "2026-12-25T13:53:40.696587+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -14460,14 +14488,14 @@
       ],
       "currency": "RON",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:06.433928+00:00"
+      "priceObservedAt": "2026-12-25T13:53:41.733437+00:00"
     },
     {
       "code": "rs",
       "name": "Serbia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/rs/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:05.104885+00:00",
+      "checkedAt": "2026-12-25T13:53:40.966803+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -14572,14 +14600,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:06.682576+00:00"
+      "priceObservedAt": "2026-12-25T13:53:42.061554+00:00"
     },
     {
       "code": "ru",
       "name": "Россия",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ru/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:04.957920+00:00",
+      "checkedAt": "2026-12-25T13:53:40.852534+00:00",
       "purchases": [],
       "status": "unavailable",
       "httpStatus": 404,
@@ -14590,7 +14618,7 @@
       "name": "Rwanda",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/rw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:44.220570+00:00",
+      "checkedAt": "2026-12-25T13:53:26.633919+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -14695,14 +14723,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:45.294883+00:00"
+      "priceObservedAt": "2026-12-25T13:53:27.360886+00:00"
     },
     {
       "code": "sa",
       "name": "Saudi Arabia",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:44.382457+00:00",
+      "checkedAt": "2026-12-25T13:53:26.950302+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -14807,14 +14835,14 @@
       ],
       "currency": "SAR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:45.541212+00:00"
+      "priceObservedAt": "2026-12-25T13:53:27.631653+00:00"
     },
     {
       "code": "sb",
       "name": "Solomon Islands",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/sb/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:54.406757+00:00",
+      "checkedAt": "2026-12-25T13:53:33.417231+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -14919,14 +14947,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:55.609536+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.070876+00:00"
     },
     {
       "code": "sc",
       "name": "Seychelles",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/sc/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:44.786562+00:00",
+      "checkedAt": "2026-12-25T13:53:27.360933+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -15031,14 +15059,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:45.963270+00:00"
+      "priceObservedAt": "2026-12-25T13:53:28.072396+00:00"
     },
     {
       "code": "se",
       "name": "Sverige",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/se/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:06.394950+00:00",
+      "checkedAt": "2026-12-25T13:53:41.733495+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -15143,14 +15171,14 @@
       ],
       "currency": "SEK",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:07.352555+00:00"
+      "priceObservedAt": "2026-12-25T13:53:42.306174+00:00"
     },
     {
       "code": "sg",
       "name": "Singapore",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/sg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:53.704802+00:00",
+      "checkedAt": "2026-12-25T13:53:33.327372+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -15255,14 +15283,14 @@
       ],
       "currency": "SGD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:54.406709+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.091030+00:00"
     },
     {
       "code": "si",
       "name": "Slovenia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/si/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:05.222069+00:00",
+      "checkedAt": "2026-12-25T13:53:41.188113+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -15367,14 +15395,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:06.719560+00:00"
+      "priceObservedAt": "2026-12-25T13:53:42.327767+00:00"
     },
     {
       "code": "sk",
       "name": "Slovakia",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/sk/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:05.144094+00:00",
+      "checkedAt": "2026-12-25T13:53:41.079086+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -15479,14 +15507,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:06.699458+00:00"
+      "priceObservedAt": "2026-12-25T13:53:42.170793+00:00"
     },
     {
       "code": "sl",
       "name": "Sierra Leone",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/sl/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:45.294939+00:00",
+      "checkedAt": "2026-12-25T13:53:27.377851+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -15591,14 +15619,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:46.372772+00:00"
+      "priceObservedAt": "2026-12-25T13:53:28.186400+00:00"
     },
     {
       "code": "sn",
       "name": "Senegal",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/sn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:44.428616+00:00",
+      "checkedAt": "2026-12-25T13:53:27.236505+00:00",
       "purchases": [
         {
           "name": "ChatGPT Plus",
@@ -15703,14 +15731,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:45.552732+00:00"
+      "priceObservedAt": "2026-12-25T13:53:27.922596+00:00"
     },
     {
       "code": "sr",
       "name": "Suriname",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/sr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:13.270598+00:00",
+      "checkedAt": "2026-12-25T13:54:02.991645+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -15815,14 +15843,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:14.431943+00:00"
+      "priceObservedAt": "2026-12-25T13:54:03.716159+00:00"
     },
     {
       "code": "st",
       "name": "São Tomé and Príncipe",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/st/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:44.317697+00:00",
+      "checkedAt": "2026-12-25T13:53:26.773426+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -15927,14 +15955,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:45.384770+00:00"
+      "priceObservedAt": "2026-12-25T13:53:27.493712+00:00"
     },
     {
       "code": "sv",
       "name": "El Salvador (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/sv/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:10.560953+00:00",
+      "checkedAt": "2026-12-25T13:53:56.585749+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -16039,14 +16067,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:11.345305+00:00"
+      "priceObservedAt": "2026-12-25T13:54:01.554012+00:00"
     },
     {
       "code": "sz",
       "name": "Eswatini",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/sz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:37.634471+00:00",
+      "checkedAt": "2026-12-25T13:53:22.624292+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -16151,14 +16179,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:38.751473+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.394522+00:00"
     },
     {
       "code": "tc",
       "name": "Turks and Caicos",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/tc/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:13.980715+00:00",
+      "checkedAt": "2026-12-25T13:54:03.484321+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -16263,14 +16291,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:15.127200+00:00"
+      "priceObservedAt": "2026-12-25T13:54:04.231385+00:00"
     },
     {
       "code": "td",
       "name": "Chad",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/td/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:37.042633+00:00",
+      "checkedAt": "2026-12-25T13:53:22.307117+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -16375,14 +16403,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:38.181877+00:00"
+      "priceObservedAt": "2026-12-25T13:53:23.045566+00:00"
     },
     {
       "code": "th",
       "name": "Thailand",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/th/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:54.560946+00:00",
+      "checkedAt": "2026-12-25T13:53:33.721845+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -16487,14 +16515,14 @@
       ],
       "currency": "THB",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:56.022914+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.505217+00:00"
     },
     {
       "code": "tj",
       "name": "Tajikistan",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/tj/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:45.552778+00:00",
+      "checkedAt": "2026-12-25T13:53:27.922652+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -16599,14 +16627,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:47.057843+00:00"
+      "priceObservedAt": "2026-12-25T13:53:28.994457+00:00"
     },
     {
       "code": "tm",
       "name": "Turkmenistan",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/tm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:46.504053+00:00",
+      "checkedAt": "2026-12-25T13:53:28.256146+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -16711,14 +16739,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:48.008955+00:00"
+      "priceObservedAt": "2026-12-25T13:53:29.327918+00:00"
     },
     {
       "code": "tn",
       "name": "Tunisia",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/tn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:46.372836+00:00",
+      "checkedAt": "2026-12-25T13:53:28.186452+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -16823,14 +16851,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:47.509296+00:00"
+      "priceObservedAt": "2026-12-25T13:53:28.943969+00:00"
     },
     {
       "code": "to",
       "name": "Tonga",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/to/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:54.611484+00:00",
+      "checkedAt": "2026-12-25T13:53:34.001382+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -16935,14 +16963,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:55.705818+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.799607+00:00"
     },
     {
       "code": "tr",
       "name": "Türkiye (English)",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/tr/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:06.682625+00:00",
+      "checkedAt": "2026-12-25T13:53:42.061608+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17047,14 +17075,14 @@
       ],
       "currency": "TRY",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:07.583049+00:00"
+      "priceObservedAt": "2026-12-25T13:53:42.820327+00:00"
     },
     {
       "code": "tt",
       "name": "Trinidad and Tobago",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/tt/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:13.339300+00:00",
+      "checkedAt": "2026-12-25T13:54:03.014446+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17159,14 +17187,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:14.481289+00:00"
+      "priceObservedAt": "2026-12-25T13:54:03.700181+00:00"
     },
     {
       "code": "tw",
       "name": "台灣",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/tw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:54.425181+00:00",
+      "checkedAt": "2026-12-25T13:53:33.617044+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 200",
@@ -17271,14 +17299,14 @@
       ],
       "currency": "TWD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:55.144424+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.001326+00:00"
     },
     {
       "code": "tz",
       "name": "Tanzania, United Republic Of",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/tz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:45.963324+00:00",
+      "checkedAt": "2026-12-25T13:53:28.072451+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17383,14 +17411,14 @@
       ],
       "currency": "TZS",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:47.498146+00:00"
+      "priceObservedAt": "2026-12-25T13:53:28.755603+00:00"
     },
     {
       "code": "ua",
       "name": "Ukraine",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/ua/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:06.699607+00:00",
+      "checkedAt": "2026-12-25T13:53:42.170840+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17495,14 +17523,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:08.309649+00:00"
+      "priceObservedAt": "2026-12-25T13:53:43.231796+00:00"
     },
     {
       "code": "ug",
       "name": "Uganda",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ug/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:47.058496+00:00",
+      "checkedAt": "2026-12-25T13:53:28.755651+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17607,14 +17635,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:48.451049+00:00"
+      "priceObservedAt": "2026-12-25T13:53:29.491870+00:00"
     },
     {
       "code": "us",
       "name": "United States",
       "region": "The United States and Canada",
       "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:14.481340+00:00",
+      "checkedAt": "2026-12-25T13:54:03.701038+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17719,14 +17747,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:15.030110+00:00"
+      "priceObservedAt": "2026-12-25T13:54:03.751194+00:00"
     },
     {
       "code": "uy",
       "name": "Uruguay (English)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/uy/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:14.318066+00:00",
+      "checkedAt": "2026-12-25T13:54:03.577470+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17831,14 +17859,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:15.268938+00:00"
+      "priceObservedAt": "2026-12-25T13:54:04.433833+00:00"
     },
     {
       "code": "uz",
       "name": "Uzbekistan",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/uz/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:55.054491+00:00",
+      "checkedAt": "2026-12-25T13:53:34.054565+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -17943,14 +17971,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:56.584501+00:00"
+      "priceObservedAt": "2026-12-25T13:53:35.207345+00:00"
     },
     {
       "code": "vc",
       "name": "St. Vincent and The Grenadines",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/vc/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:13.200447+00:00",
+      "checkedAt": "2026-12-25T13:54:02.857759+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18055,14 +18083,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:14.318020+00:00"
+      "priceObservedAt": "2026-12-25T13:54:03.598603+00:00"
     },
     {
       "code": "ve",
       "name": "Venezuela (Español)",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/ve/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:14.339681+00:00",
+      "checkedAt": "2026-12-25T13:54:03.598639+00:00",
       "purchases": [],
       "status": "unavailable",
       "httpStatus": 404,
@@ -18073,7 +18101,7 @@
       "name": "Virgin Islands, British",
       "region": "Latin America and the Caribbean",
       "sourceUrl": "https://apps.apple.com/vg/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:09.281096+00:00",
+      "checkedAt": "2026-12-25T13:53:47.789411+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18176,8 +18204,10 @@
           "family": "credits"
         }
       ],
+      "status": "stale",
+      "httpStatus": 429,
+      "error": "HTTP 429",
       "currency": "USD",
-      "status": "available",
       "priceObservedAt": "2026-12-25T06:08:10.463291+00:00"
     },
     {
@@ -18185,7 +18215,7 @@
       "name": "Vietnam",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/vn/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:55.609582+00:00",
+      "checkedAt": "2026-12-25T13:53:34.091852+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18290,14 +18320,14 @@
       ],
       "currency": "VND",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:57.029408+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.859758+00:00"
     },
     {
       "code": "vu",
       "name": "Vanuatu",
       "region": "Asia Pacific",
       "sourceUrl": "https://apps.apple.com/vu/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:55.144472+00:00",
+      "checkedAt": "2026-12-25T13:53:34.070914+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18402,14 +18432,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:56.307281+00:00"
+      "priceObservedAt": "2026-12-25T13:53:34.750270+00:00"
     },
     {
       "code": "xk",
       "name": "Kosovo",
       "region": "Europe",
       "sourceUrl": "https://apps.apple.com/xk/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:08:01.271289+00:00",
+      "checkedAt": "2026-12-25T13:53:38.139792+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18514,14 +18544,14 @@
       ],
       "currency": "EUR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:08:02.790017+00:00"
+      "priceObservedAt": "2026-12-25T13:53:39.379339+00:00"
     },
     {
       "code": "ye",
       "name": "Yemen",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/ye/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:47.498197+00:00",
+      "checkedAt": "2026-12-25T13:53:28.944023+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18626,14 +18656,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:48.780056+00:00"
+      "priceObservedAt": "2026-12-25T13:53:29.634628+00:00"
     },
     {
       "code": "za",
       "name": "South Africa",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/za/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:45.384827+00:00",
+      "checkedAt": "2026-12-25T13:53:27.493769+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18676,11 +18706,11 @@
           "family": "subscription"
         },
         {
-          "name": "2500 Credits",
-          "amount": 1819.0,
-          "displayPrice": "R1,819.00",
+          "name": "1250 Credits",
+          "amount": 1009.0,
+          "displayPrice": "R1,009.00",
           "period": null,
-          "key": "2500-credits-1",
+          "key": "1250-credits-1",
           "ordinal": 1,
           "sameNameCount": 1,
           "family": "credits"
@@ -18738,14 +18768,14 @@
       ],
       "currency": "ZAR",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:46.503998+00:00"
+      "priceObservedAt": "2026-12-25T13:53:28.256089+00:00"
     },
     {
       "code": "zm",
       "name": "Zambia",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/zm/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:47.509334+00:00",
+      "checkedAt": "2026-12-25T13:53:28.995130+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18850,14 +18880,14 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:48.523171+00:00"
+      "priceObservedAt": "2026-12-25T13:53:29.759842+00:00"
     },
     {
       "code": "zw",
       "name": "Zimbabwe",
       "region": "Africa, Middle East, and India",
       "sourceUrl": "https://apps.apple.com/zw/app/chatgpt/id6448311069?l=en-GB",
-      "checkedAt": "2026-12-25T06:07:47.849718+00:00",
+      "checkedAt": "2026-12-25T13:53:29.328585+00:00",
       "purchases": [
         {
           "name": "ChatGPT Pro 500",
@@ -18962,7 +18992,7 @@
       ],
       "currency": "USD",
       "status": "available",
-      "priceObservedAt": "2026-12-25T06:07:49.005917+00:00"
+      "priceObservedAt": "2026-12-25T13:53:30.052693+00:00"
     }
   ]
 }
